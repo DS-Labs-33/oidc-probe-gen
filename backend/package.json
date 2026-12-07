@@ -1,0 +1,54 @@
+{
+  "name": "dclub-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "lint": "eslint \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "test:storewide-offer": "tsx --test src/tests/storewide-offer.test.ts",
+    "test:webhook": "tsx --test src/tests/shiprocket-webhook-dual-status.test.ts",
+    "test:return-gate": "tsx --test src/tests/return-refund-verification-gate.test.ts",
+    "test:categories": "tsx --test src/tests/category-delete-safety.test.ts",
+    "test:reels": "tsx --test src/tests/influencer-reels.test.ts",
+    "test:auth-session": "tsx --test src/tests/auth-session.test.ts",
+    "test:audit": "tsx src/tests/audit-e2e-runner.ts",
+    "test:e2e-ui": "tsx src/tests/comprehensive-e2e-and-ui-verifier.ts",
+    "test:puppeteer-ui": "tsx src/tests/puppeteer-ui-reviewer.ts",
+    "test:storefront-audit": "tsx src/tests/comprehensive-storefront-audit.ts"
+  },
+  "overrides": {
+    "zod-to-json-schema": "3.24.3"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.3.0",
+    "@fastify/helmet": "^13.1.0",
+    "@fastify/multipart": "^10.1.0",
+    "@fastify/rate-limit": "^11.2.0",
+    "@fastify/swagger": "^9.8.1",
+    "@fastify/swagger-ui": "^6.1.1",
+    "@phonepe-pg/pg-sdk-node": "^2.0.6",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.3.1",
+    "fastify": "^5.11.0",
+    "fastify-plugin": "^6.0.0",
+    "fastify-type-provider-zod": "^4.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.0",
+    "pino": "^10.3.1",
+    "pino-pretty": "^13.1.3",
+    "tsx": "^4.23.13",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.23.1",
+    "puppeteer-core": "^25.16.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.4"
+  }
+}

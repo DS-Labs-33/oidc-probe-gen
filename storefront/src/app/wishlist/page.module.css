@@ -1,0 +1,137 @@
+.wishlistPage {
+  padding: 16px 0 48px 0;
+  font-family: var(--font-family);
+  min-height: 60vh;
+}
+
+@media (min-width: 768px) {
+  .wishlistPage {
+    padding: 32px 0 64px 0;
+  }
+}
+
+.pageHeader {
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border, #E8E2D8);
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pageTitle {
+  font-family: var(--font-family-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #1A1615);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+@media (min-width: 768px) {
+  .pageTitle {
+    font-size: 2rem;
+  }
+}
+
+.itemCountBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  padding: 4px 10px;
+  border-radius: var(--radius-component, 10px);
+  white-space: nowrap;
+}
+
+.grid {
+  margin-top: 16px;
+}
+
+/* Empty State */
+.emptyContainer {
+  padding: 48px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .emptyContainer {
+    padding: 64px 0;
+  }
+}
+
+.emptyIconCircle {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-component, 10px);
+  background: var(--color-danger-subtle, #FAECEC);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.emptyHeartIcon {
+  color: var(--color-danger, #9E2A2B);
+}
+
+.emptyTitle {
+  font-family: var(--font-family-display);
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #1A1615);
+  margin: 0 0 8px 0;
+}
+
+@media (min-width: 768px) {
+  .emptyTitle {
+    font-size: 1.75rem;
+  }
+}
+
+.emptyDescription {
+  margin: 0 0 20px 0;
+  color: var(--color-text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 0;
+  gap: 12px;
+  color: var(--color-text-secondary);
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent, #CE6F88);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

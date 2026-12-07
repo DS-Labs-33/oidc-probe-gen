@@ -1,0 +1,23 @@
+{
+  "name": "dclub-database",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "migrate:postgres": "node scripts/migrate-postgres.js",
+    "verify": "node scripts/verify-all.js",
+    "seed": "node scripts/seed.js",
+    "admin": "npx tsx scripts/create-admin.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.3.1",
+    "pg": "^8.23.0",
+    "tsx": "^4.23.13"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.23.1"
+  }
+}

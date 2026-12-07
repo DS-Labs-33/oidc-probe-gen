@@ -1,0 +1,1 @@
+export { HomeOutfitHero } from './HomeOutfitHero';

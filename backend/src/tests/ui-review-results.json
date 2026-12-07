@@ -1,0 +1,308 @@
+[
+  {
+    "url": "/",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 67,
+    "layoutIssues": []
+  },
+  {
+    "url": "/shop",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 76,
+    "layoutIssues": []
+  },
+  {
+    "url": "/product/dclub-womens-hipster-panties-super-soft-cotton-combo-pack-of-3",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 60,
+    "layoutIssues": []
+  },
+  {
+    "url": "/cart",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 61,
+    "layoutIssues": []
+  },
+  {
+    "url": "/checkout",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 10,
+    "layoutIssues": []
+  },
+  {
+    "url": "/account/sign-in",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 10,
+    "layoutIssues": []
+  },
+  {
+    "url": "/categories",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 10,
+    "layoutIssues": []
+  },
+  {
+    "url": "/about",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 10,
+    "layoutIssues": []
+  },
+  {
+    "url": "/contact",
+    "viewport": {
+      "name": "Desktop (1440x900)",
+      "width": 1440,
+      "height": 900
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 1430,
+    "clientWidth": 1440,
+    "brokenImages": 0,
+    "smallTouchTargets": 10,
+    "layoutIssues": []
+  },
+  {
+    "url": "/",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 68,
+    "layoutIssues": []
+  },
+  {
+    "url": "/shop",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 45,
+    "layoutIssues": []
+  },
+  {
+    "url": "/product/dclub-womens-hipster-panties-super-soft-cotton-combo-pack-of-3",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 53,
+    "layoutIssues": []
+  },
+  {
+    "url": "/cart",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 62,
+    "layoutIssues": []
+  },
+  {
+    "url": "/checkout",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 11,
+    "layoutIssues": []
+  },
+  {
+    "url": "/account/sign-in",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 11,
+    "layoutIssues": []
+  },
+  {
+    "url": "/categories",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 11,
+    "layoutIssues": []
+  },
+  {
+    "url": "/about",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 11,
+    "layoutIssues": []
+  },
+  {
+    "url": "/contact",
+    "viewport": {
+      "name": "Mobile (375x812)",
+      "width": 375,
+      "height": 812
+    },
+    "status": 200,
+    "consoleErrors": [],
+    "failedRequests": [],
+    "horizontalOverflow": false,
+    "scrollWidth": 365,
+    "clientWidth": 375,
+    "brokenImages": 0,
+    "smallTouchTargets": 11,
+    "layoutIssues": []
+  }
+]

@@ -1,0 +1,222 @@
+:root {
+  /* ==========================================================================
+     DCLUB DESIGN SYSTEM — WARM CHAMPAGNE SAND & ESPRESSO PLUM
+     ========================================================================== */
+
+  /* Neutral Tone Scale (Champagne Sand to Deep Espresso Plum) */
+  --color-neutral-50: #F1DFD3;   /* Warm Champagne Sand canvas */
+  --color-neutral-100: #E4C5B3;  /* Terracotta Sand band */
+  --color-neutral-200: #D8BBAE;  /* Soft Sand Stone border */
+  --color-neutral-300: #C6A394;  /* Muted Sand Pebble */
+  --color-neutral-400: #9E7364;  /* Warm Dust */
+  --color-neutral-500: #7A4A3A;  /* Warm Umber muted text */
+  --color-neutral-600: #5C3A34;  /* Deep Umber secondary text */
+  --color-neutral-700: #4A2736;  /* Dark Plum Wine */
+  --color-neutral-800: #3A1D2F;  /* Deep Plum Charcoal */
+  --color-neutral-900: #2E1626;  /* Espresso Plum Noir */
+
+  /* Semantic Base Colors */
+  --color-background: #F1DFD3;       /* Global page canvas */
+  --color-surface: #FAF5F0;          /* Warm Ivory card, header, modal surface */
+  --color-surface-subtle: #E9D2C2;   /* Subtle raised sand */
+  --color-surface-hover: #E4C5B3;    /* Warm hover sand */
+  --color-card: #FAF5F0;
+
+  /* Primary Accent: Deep Espresso Plum */
+  --color-primary: #2E1626;
+  --color-primary-hover: #432138;
+  --color-primary-subtle: #E9D2C2;
+
+  /* Secondary Neutral */
+  --color-secondary: #E4C5B3;
+  --color-secondary-hover: #D9B49F;
+
+  /* Secondary Accent: Warm Terracotta Umber */
+  --color-accent: #7A4A3A;
+  --color-accent-hover: #5E3629;
+  --color-accent-subtle: #E9D2C2;
+  --color-accent-border: rgba(46, 22, 38, 0.28);
+
+  /* Editorial Pastel Supports */
+  --color-pastel-rose: #F1DFD3;
+  --color-pastel-peach: #E4C5B3;
+  --color-pastel-lavender: #EAE0DC;
+  --color-pastel-sage: #E5EAE6;
+
+  /* Borders & Hairlines */
+  --color-border: rgba(46, 22, 38, 0.22);
+  --color-border-subtle: rgba(46, 22, 38, 0.12);
+  --color-divider: rgba(46, 22, 38, 0.16);
+
+  /* Typography Colors (WCAG AA/AAA Contrast) */
+  --color-text-primary: #2E1626;   /* Espresso Plum */
+  --color-text-secondary: #5C3A34; /* High-contrast Umber */
+  --color-text-muted: #7A4A3A;     /* Warm Umber caption */
+  --color-text-inverse: #F1DFD3;   /* Champagne Sand on Espresso Plum */
+  --color-text-accent: #7A4A3A;
+
+  /* Status Colors (Restrained) */
+  --color-success: #25583B;
+  --color-success-subtle: #EDF6F1;
+  --color-warning: #8E5617;
+  --color-warning-subtle: #FAF0E2;
+  --color-danger: #9B2537;
+  --color-danger-subtle: #FAEAEC;
+  --color-info: #1F5F63;
+  --color-info-subtle: #EAF3F3;
+
+  /* Interactive & Component Specifics */
+  --color-skeleton: #E7CEBE;
+  --color-skeleton-shimmer: #F3E4DA;
+  --color-overlay: rgba(46, 22, 38, 0.56);
+  --color-badge: #2E1626;
+  --color-rating: #7A4A3A;
+  --color-disabled: #A88479;
+  --color-selection: #E4C5B3;
+  --color-focus-ring: #1F5F63;
+
+  /* Spacing System */
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-20: 1.25rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-40: 2.5rem;
+  --space-48: 3rem;
+  --space-56: 3.5rem;
+  --space-64: 4rem;
+  --space-80: 5rem;
+  --space-96: 6rem;
+
+  /* Radius System */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-pill: 999px;
+  --radius-component: 8px;
+  --radius-card: 6px;
+
+  /* Shadow System - Quiet Warm Neutrals */
+  --shadow-level1: 0 2px 6px rgba(46, 22, 38, 0.05);
+  --shadow-level2: 0 4px 12px rgba(46, 22, 38, 0.08);
+  --shadow-level3: 0 10px 24px rgba(46, 22, 38, 0.1);
+  --shadow-hover: 0 8px 20px rgba(46, 22, 38, 0.1);
+  --shadow-modal: 0 20px 44px rgba(46, 22, 38, 0.2);
+  --shadow-dropdown: 0 10px 24px rgba(46, 22, 38, 0.12);
+
+  /* Typography System */
+  --font-family: var(--font-hanken, 'Hanken Grotesk'), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-family-display: var(--font-fraunces, Georgia, serif);
+  --font-family-serif: var(--font-fraunces, Georgia, serif);
+
+  --text-display-size: 3.5rem;
+  --text-display-weight: 300;
+  --text-display-lh: 1.05;
+  --text-display-ls: -0.02em;
+
+  --text-h1-size: 3rem;
+  --text-h1-weight: 300;
+  --text-h1-lh: 1.08;
+
+  --text-h2-size: 2.25rem;
+  --text-h2-weight: 300;
+  --text-h2-lh: 1.12;
+
+  --text-h3-size: 1.75rem;
+  --text-h3-weight: 400;
+  --text-h3-lh: 1.2;
+
+  --text-h4-size: 1.25rem;
+  --text-h4-weight: 500;
+  --text-h4-lh: 1.35;
+
+  --text-h5-size: 1.125rem;
+  --text-h5-weight: 500;
+  --text-h5-lh: 1.45;
+
+  --text-h6-size: 1rem;
+  --text-h6-weight: 600;
+  --text-h6-lh: 1.5;
+
+  --text-subtitle-size: 1.125rem;
+  --text-subtitle-weight: 400;
+  --text-subtitle-lh: 1.55;
+
+  --text-body-large-size: 1.0625rem;
+  --text-body-large-weight: 400;
+  --text-body-large-lh: 1.55;
+
+  --text-body-size: 1rem;
+  --text-body-weight: 400;
+  --text-body-lh: 1.55;
+
+  --text-body-small-size: 0.875rem;
+  --text-body-small-weight: 400;
+  --text-body-small-lh: 1.5;
+
+  --text-caption-size: 0.75rem;
+  --text-caption-weight: 400;
+  --text-caption-lh: 1.4;
+
+  --text-label-size: 0.75rem;
+  --text-label-weight: 500;
+  --text-label-lh: 1.2;
+  --text-label-ls: 0.04em;
+
+  --text-button-size: 0.875rem;
+  --text-button-weight: 600;
+  --text-button-lh: 1;
+
+  --text-nav-size: 0.9375rem;
+  --text-nav-weight: 500;
+  --text-nav-lh: 1;
+
+  --text-price-size: 1.0625rem;
+  --text-price-weight: 600;
+  --text-price-lh: 1.4;
+
+  --text-product-title-size: 1rem;
+  --text-product-title-weight: 500;
+  --text-product-title-lh: 1.4;
+
+  /* Motion System (Restrained, Crisp) */
+  --motion-hover: 0.15s ease;
+  --motion-button-press: 0.1s ease;
+  --motion-fade: 0.25s ease;
+  --motion-scale: 0.25s ease;
+  --motion-page: 0.25s ease;
+  --motion-modal: 0.2s ease;
+  --motion-drawer: 0.28s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-hover: 0s linear;
+    --motion-button-press: 0s linear;
+    --motion-fade: 0s linear;
+    --motion-scale: 0s linear;
+    --motion-page: 0s linear;
+    --motion-modal: 0s linear;
+    --motion-drawer: 0s linear;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

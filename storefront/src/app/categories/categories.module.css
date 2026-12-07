@@ -1,0 +1,149 @@
+.page {
+  padding-bottom: 5rem;
+  background-color: var(--color-background, #FAF8F5);
+}
+
+.header {
+  padding: 4.5rem 0 3rem;
+  text-align: center;
+  background-color: var(--color-surface, #FFFFFF);
+  border-bottom: 1px solid var(--color-border, #E8E2D8);
+  margin-bottom: 3.5rem;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-accent, #CE6F88);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--font-family-display);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  color: var(--color-text-primary, #1A1615);
+  margin: 0 0 1rem;
+  letter-spacing: -0.015em;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary, #57524E);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  border: 1px solid var(--color-border, #E8E2D8);
+  border-radius: var(--radius-md, 12px);
+  background-color: var(--color-surface, #FFFFFF);
+  padding: 2.25rem 2rem;
+  box-shadow: var(--shadow-level1);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: var(--color-accent, #CE6F88);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+
+.card:active {
+  transform: scale(0.99);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.collectionNum {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  color: var(--color-accent, #CE6F88);
+}
+
+.catName {
+  font-family: var(--font-family-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #1A1615);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.catDesc {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary, #57524E);
+  margin: 0;
+}
+
+.viewLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1615);
+  margin-top: 0.75rem;
+  transition: color 0.15s ease;
+}
+
+.card:hover .viewLink {
+  color: var(--color-accent, #CE6F88);
+}
+
+.empty {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--color-text-secondary);
+}
+
+.btnShop {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-primary, #381A28);
+  color: var(--color-text-inverse, #ffffff);
+  border: 1px solid var(--color-primary, #381A28);
+  border-radius: var(--radius-md, 12px);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: var(--shadow-level1);
+  transition: background-color 0.15s ease,
+              color 0.15s ease,
+              border-color 0.15s ease,
+              box-shadow 0.15s ease,
+              transform 0.1s ease;
+}
+
+.btnShop:hover {
+  background-color: var(--color-primary-hover, #2C2723);
+  border-color: var(--color-primary-hover, #2C2723);
+  box-shadow: var(--shadow-level2);
+}
+
+.btnShop:active {
+  transform: scale(0.97);
+}

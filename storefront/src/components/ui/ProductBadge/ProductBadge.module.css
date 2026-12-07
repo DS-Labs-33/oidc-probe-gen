@@ -1,0 +1,24 @@
+.productBadge {
+  position: absolute;
+  z-index: 10;
+}
+
+.top-left {
+  top: var(--space-8);
+  left: var(--space-8);
+}
+
+.top-right {
+  top: var(--space-8);
+  right: var(--space-8);
+}
+
+.bottom-left {
+  bottom: var(--space-8);
+  left: var(--space-8);
+}
+
+.bottom-right {
+  bottom: var(--space-8);
+  right: var(--space-8);
+}

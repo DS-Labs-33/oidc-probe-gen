@@ -1,0 +1,88 @@
+.contactPage {
+  padding: var(--space-64) 0;
+  font-family: var(--font-family);
+}
+
+.intro {
+  max-width: 600px;
+  margin: 0 auto var(--space-48) auto;
+  color: var(--color-text-secondary);
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 1024px) {
+  .intro {
+    max-width: 800px;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.submitButton {
+  margin-top: var(--space-8);
+}
+
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.contactIcon {
+  color: var(--color-accent, #B8934A);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm, 4px);
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.contactTitle {
+  margin: 0 0 var(--space-4) 0;
+  font-family: var(--font-family-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.contactText {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  font-size: 0.9375rem;
+}
+
+.mapPlaceholder {
+  display: flex;
+  width: 100%;
+  height: 300px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm, 4px);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}

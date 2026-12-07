@@ -1,0 +1,31 @@
+.card {
+  background-color: var(--color-card);
+  font-family: var(--font-family);
+  border-radius: var(--radius-component, 10px);
+  overflow: hidden;
+}
+
+/* Padding */
+.padding-none { padding: 0; }
+.padding-sm { padding: var(--space-12); }
+.padding-md { padding: var(--space-24); }
+.padding-lg { padding: var(--space-32); }
+
+/* Elevation */
+.elevation-none { box-shadow: none; }
+.elevation-level1 { box-shadow: var(--shadow-level1); }
+.elevation-level2 { box-shadow: var(--shadow-level2); }
+.elevation-level3 { box-shadow: var(--shadow-level3); }
+
+/* Radius */
+.radius-none { border-radius: 0; }
+.radius-sm { border-radius: var(--radius-sm); }
+.radius-md { border-radius: var(--radius-md); }
+.radius-lg { border-radius: var(--radius-lg); }
+.radius-xl { border-radius: var(--radius-xl); }
+.radius-2xl { border-radius: var(--radius-2xl); }
+
+/* Border */
+.bordered {
+  border: 1px solid var(--color-border);
+}

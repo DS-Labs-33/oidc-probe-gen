@@ -1,0 +1,13 @@
+.state {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  align-items: center;
+  padding: var(--space-64) 0;
+  text-align: center;
+}
+
+.message {
+  color: var(--color-text-secondary);
+  font-size: var(--text-body-small-size);
+}

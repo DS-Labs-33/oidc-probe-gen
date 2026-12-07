@@ -1,0 +1,26 @@
+.ratingWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-family: var(--font-family);
+}
+
+.stars {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-border);
+}
+
+.star {
+  display: inline-flex;
+  color: inherit;
+}
+
+.filled {
+  color: var(--color-rating);
+}
+
+.count {
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}

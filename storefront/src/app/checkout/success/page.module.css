@@ -1,0 +1,422 @@
+/* ==========================================================================
+   DCLUB LUXURY CHECKOUT SUCCESS STYLES
+   ========================================================================== */
+
+.successPage {
+  min-height: calc(100vh - 140px);
+  padding: 40px 16px 80px;
+  background-color: var(--color-background, var(--color-surface-subtle, #F4F0EA));
+  font-family: var(--font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  color: var(--color-text-primary, #1A1A1A);
+}
+
+.successCard {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--color-card, #FFFFFF);
+  border: 1px solid var(--color-border, #E8E5E1);
+  border-radius: var(--radius-component, 10px);
+  padding: 36px 24px;
+  text-align: center;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+}
+
+@media (min-width: 768px) {
+  .successCard {
+    padding: 48px 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .successCard {
+    max-width: 840px;
+  }
+}
+
+.iconCircle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background-color: var(--color-primary, #1C1917);
+  color: #ffffff;
+  border-radius: var(--radius-sm, 4px);
+  margin-bottom: 20px;
+  box-shadow: none;
+}
+
+.title {
+  font-family: var(--font-family-display, 'Playfair Display', Georgia, serif);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1A1A);
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--color-text-secondary, #6B6966);
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+.orderBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: var(--color-neutral-100, var(--color-surface-subtle, #F4F0EA));
+  border: 1px dashed var(--color-border, #D6D3D0);
+  border-radius: var(--radius-sm, 4px);
+  font-size: 13px;
+  color: var(--color-text-secondary, #6B6966);
+  margin-bottom: 28px;
+}
+
+.orderNumber {
+  font-weight: 700;
+  color: var(--color-text-primary, #1A1615);
+  letter-spacing: 0.04em;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 20px;
+  background-color: var(--color-neutral-100, var(--color-surface-subtle, #F4F0EA));
+  border-radius: var(--radius-sm, 4px);
+  border: 1px solid var(--color-divider, #F0EDE9);
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 640px) {
+  .metaGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+.metaItemTitle {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-muted, #A39E99);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.metaItemValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1A1A);
+  margin: 0;
+}
+
+.statusPaid {
+  color: #15803D;
+}
+
+.infoBox {
+  margin-top: 24px;
+  padding: 16px 20px;
+  background-color: var(--color-surface-subtle, #F4F0EA);
+  border-left: 3px solid var(--color-accent, #B8934A);
+  border-radius: 0;
+  font-size: 13px;
+  color: var(--color-text-secondary, #4A4A4A);
+  text-align: left;
+  line-height: 1.55;
+}
+
+.actionsGroup {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+@media (max-width: 640px) {
+  .actionsGroup {
+    flex-direction: column;
+  }
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  background-color: var(--color-primary, #1C1917);
+  color: #FFFFFF;
+  border: 1px solid var(--color-primary, #1C1917);
+  border-radius: var(--radius-sm, 4px);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.15s ease,
+              color 0.15s ease,
+              border-color 0.15s ease,
+              box-shadow 0.15s ease,
+              transform 0.1s ease;
+  box-shadow: none;
+  user-select: none;
+}
+
+.primaryBtn:hover {
+  background-color: var(--color-primary-hover, #2C2723);
+  color: #FFFFFF;
+  border-color: var(--color-primary-hover, #2C2723);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.primaryBtn:active {
+  transform: scale(0.97);
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  background-color: #FFFFFF;
+  color: var(--color-text-primary, #1A1615);
+  border: 1px solid var(--color-primary, #1C1917);
+  border-radius: var(--radius-sm, 4px);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.15s ease,
+              color 0.15s ease,
+              border-color 0.15s ease,
+              box-shadow 0.15s ease,
+              transform 0.1s ease;
+  user-select: none;
+}
+
+.secondaryBtn:hover {
+  background-color: var(--color-primary, #1C1917);
+  color: #FFFFFF;
+  border-color: var(--color-primary, #1C1917);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.secondaryBtn:active {
+  transform: scale(0.97);
+}
+
+/* ==========================================================================
+   IN-PAGE RECEIPT SKELETON (QUIET LUXURY)
+   ========================================================================== */
+
+.skeletonIcon {
+  width: 64px;
+  height: 64px;
+  background-color: #f5f5f4;
+  border-radius: var(--radius-sm, 4px);
+  margin: 0 auto 20px;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+.skeletonTitle {
+  width: 280px;
+  max-width: 80%;
+  height: 32px;
+  background-color: #f5f5f4;
+  border-radius: 4px;
+  margin: 0 auto 12px;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+.skeletonSubtitle {
+  width: 360px;
+  max-width: 90%;
+  height: 16px;
+  background-color: #fafaf9;
+  border-radius: 4px;
+  margin: 0 auto 28px;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+.skeletonMeta {
+  height: 72px;
+  background-color: #fafaf9;
+  border: 1px solid #f0ede9;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+/* ==========================================================================
+   UI INVOICE & BILL SUMMARY CARD
+   ========================================================================== */
+
+.invoiceCard {
+  margin-top: 24px;
+  background-color: var(--color-surface-subtle, #F4F0EA);
+  border: 1px solid var(--color-border, #e8e5e1);
+  border-radius: var(--radius-sm, 4px);
+  padding: 24px;
+  text-align: left;
+}
+
+.invoiceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e8e5e1;
+  margin-bottom: 18px;
+}
+
+.invoiceTitle {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-primary, #1A1615);
+  margin: 0;
+}
+
+.invoiceDate {
+  font-size: 12px;
+  color: #737373;
+}
+
+.invoiceItemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed #e5e7eb;
+}
+
+.invoiceItemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.invoiceItemLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.invoiceItemThumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  object-fit: cover;
+  background-color: #f5f5f4;
+  flex-shrink: 0;
+}
+
+.invoiceItemName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1615);
+  line-height: 1.3;
+}
+
+.invoiceItemMeta {
+  font-size: 12px;
+  color: #737373;
+  margin-top: 2px;
+}
+
+.invoiceItemPrice {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1615);
+  flex-shrink: 0;
+}
+
+.invoiceLedger {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.invoiceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #525252;
+}
+
+.discountRow {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.freeBadge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #15803d;
+  background-color: #dcfce7;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.taxIncluded {
+  font-size: 12px;
+  color: #15803d;
+  font-weight: 500;
+}
+
+.invoiceDivider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 6px 0;
+}
+
+.invoiceTotalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-primary, #1A1615);
+  padding-top: 4px;
+}
+
+.invoiceTotalAmount {
+  font-size: 18px;
+}
+
+.invoiceAddressBox {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e8e5e1;
+  font-size: 12px;
+  color: #525252;
+  line-height: 1.45;
+}
+
+.invoiceAddressLabel {
+  font-weight: 600;
+  color: var(--color-text-primary, #1A1615);
+  margin-right: 6px;
+}
+
+

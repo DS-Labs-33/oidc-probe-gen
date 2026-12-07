@@ -1,0 +1,22 @@
+.git
+.gitignore
+.planning
+deployment
+
+# frontend node_modules — not needed for backend build context
+storefront/node_modules
+storefront/.next
+admin/node_modules
+admin/.next
+frontend/
+
+# backend build artifacts
+backend/node_modules
+backend/dist
+
+
+# media — bind-mounted at runtime, not baked in
+media
+
+*.log
+*.tsbuildinfo

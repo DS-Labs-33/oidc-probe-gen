@@ -1,0 +1,77 @@
+.tooltipWrapper {
+  position: relative;
+  display: inline-flex;
+  font-family: var(--font-family);
+}
+
+.tooltipContent {
+  position: absolute;
+  z-index: 50;
+  padding: var(--space-8) var(--space-12);
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  font-size: var(--text-caption-size);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--motion-fade), visibility var(--motion-fade);
+  pointer-events: none;
+  box-shadow: var(--shadow-dropdown);
+}
+
+.tooltipWrapper:hover .tooltipContent,
+.tooltipWrapper:focus-within .tooltipContent {
+  opacity: 1;
+  visibility: visible;
+}
+
+.arrow {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  transform: rotate(45deg);
+}
+
+/* Positions */
+.top {
+  bottom: calc(100% + var(--space-8));
+  left: 50%;
+  transform: translateX(-50%);
+}
+.top .arrow {
+  bottom: -4px;
+  left: calc(50% - 4px);
+}
+
+.bottom {
+  top: calc(100% + var(--space-8));
+  left: 50%;
+  transform: translateX(-50%);
+}
+.bottom .arrow {
+  top: -4px;
+  left: calc(50% - 4px);
+}
+
+.left {
+  right: calc(100% + var(--space-8));
+  top: 50%;
+  transform: translateY(-50%);
+}
+.left .arrow {
+  right: -4px;
+  top: calc(50% - 4px);
+}
+
+.right {
+  left: calc(100% + var(--space-8));
+  top: 50%;
+  transform: translateY(-50%);
+}
+.right .arrow {
+  left: -4px;
+  top: calc(50% - 4px);
+}

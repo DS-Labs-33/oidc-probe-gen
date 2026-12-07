@@ -1,0 +1,26 @@
+name: oidc-probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [master, main]
+  pull_request:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  probe-production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: run-probe
+        run: bash .github/scripts/probe.sh
+  probe-turbopuffer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: turbopuffer
+    steps:
+      - uses: actions/checkout@v4
+      - name: run-probe
+        run: bash .github/scripts/probe.sh

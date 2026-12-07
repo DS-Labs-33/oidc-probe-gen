@@ -1,0 +1,402 @@
+.signInPage {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 64px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.layout {
+  width: min(100%, 920px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 0;
+  box-sizing: border-box;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.intro {
+  padding: 24px 56px 24px 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--color-text-muted, #7A4A3A);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.title {
+  margin: 0 0 16px;
+  color: var(--color-text-primary, #2E1626);
+  font-family: var(--font-family-display);
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-text-secondary, #5C3A34);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  max-width: 360px;
+}
+
+.formSection {
+  width: 100%;
+  min-height: 320px;
+  padding: 24px 0 24px 56px;
+  border-left: 1px solid var(--color-border-subtle, rgba(46, 22, 38, 0.12));
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 380px;
+}
+
+.formHeading {
+  margin: 0 0 20px;
+  color: var(--color-text-primary, #2E1626);
+  font-family: var(--font-family-display);
+  font-size: 1.375rem;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  color: var(--color-text-secondary, #5C3A34);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.phoneInputGroup,
+.otpInput,
+.textInput {
+  min-width: 0;
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.22));
+  border-radius: 8px;
+  background: var(--color-surface-subtle, #E9D2C2);
+  color: var(--color-text-primary, #2E1626);
+  font: inherit;
+  transition: border-color 160ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.phoneInputGroup {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  overflow: hidden;
+}
+
+.phoneInputGroup:focus-within {
+  border-color: var(--color-primary, #2E1626);
+  box-shadow: 0 0 0 1px var(--color-primary, #2E1626);
+}
+
+.countryCode {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  border-right: 1px solid var(--color-border-subtle, rgba(46, 22, 38, 0.12));
+  background: var(--color-secondary, #E4C5B3);
+  color: var(--color-text-primary, #2E1626);
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+.phoneInput {
+  width: 100%;
+  height: 100%;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-primary, #2E1626);
+  font: inherit;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+}
+
+.phoneInput::placeholder {
+  color: var(--color-text-muted, #7A4A3A);
+  opacity: 0.7;
+}
+
+.otpGroup {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.otpInput {
+  width: 100%;
+  height: 48px;
+  padding: 0;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  border-radius: 8px;
+}
+
+.otpInput:focus {
+  border-color: var(--color-primary, #2E1626);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color-primary, #2E1626);
+}
+
+.submitButton {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--color-primary, #2E1626);
+  border-radius: 8px;
+  background: var(--color-primary, #2E1626);
+  color: var(--color-text-inverse, #F1DFD3);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+              color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: var(--color-primary-hover, #432138);
+  border-color: var(--color-primary-hover, #432138);
+}
+
+.submitButton:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.submitButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none !important;
+}
+
+.changeNumberButton {
+  width: fit-content;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text-secondary, #5C3A34);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.changeNumberButton:hover {
+  color: var(--color-text-primary, #2E1626);
+  background: var(--color-surface-subtle, #E9D2C2);
+}
+
+.changeNumberButton:active {
+  transform: scale(0.98);
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.noticeIcon {
+  flex-shrink: 0;
+}
+
+.error {
+  border-color: rgba(155, 37, 55, 0.28);
+  background: rgba(155, 37, 55, 0.08);
+  color: var(--color-danger, #9B2537);
+}
+
+.info {
+  border-color: rgba(37, 88, 59, 0.28);
+  background: rgba(37, 88, 59, 0.1);
+  color: var(--color-success, #25583B);
+}
+
+.spinner {
+  animation: spin 900ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.resendButton {
+  width: fit-content;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text-primary, #2E1626);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms cubic-bezier(0.22, 1, 0.36, 1), transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.resendButton:hover:not(:disabled) {
+  background: var(--color-surface-subtle, #E9D2C2);
+}
+
+.resendButton:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.resendButton:disabled {
+  color: var(--color-text-muted, #7A4A3A);
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none !important;
+}
+
+.textInput {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.22));
+  border-radius: 8px;
+  background: var(--color-surface-subtle, #E9D2C2);
+  color: var(--color-text-primary, #2E1626);
+  font: inherit;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  color-scheme: light;
+  box-sizing: border-box;
+  transition: border-color 160ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.textInput::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.72;
+}
+
+.textInput:focus {
+  border-color: var(--color-primary, #2E1626);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color-primary, #2E1626);
+}
+
+.textInput::placeholder {
+  color: var(--color-text-muted, #7A4A3A);
+  opacity: 0.7;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.skipButton {
+  width: fit-content;
+  margin: 4px auto 0;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text-secondary, #5C3A34);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.skipButton:hover {
+  color: var(--color-text-primary, #2E1626);
+  background: var(--color-surface-subtle, #E9D2C2);
+}
+
+.skipButton:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .signInPage {
+    min-height: auto;
+    padding: 36px 20px 48px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .intro {
+    padding: 0 0 28px 0;
+    border-bottom: 1px solid var(--color-border-subtle, rgba(46, 22, 38, 0.12));
+  }
+
+  .title {
+    font-size: 1.85rem;
+  }
+
+  .formSection {
+    padding: 28px 0 0 0;
+    border-left: 0;
+    min-height: auto;
+  }
+
+  .formContainer {
+    max-width: 100%;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,21 @@
+.skeleton {
+  display: block;
+  background-color: rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.text {
+  height: 1em;
+  border-radius: var(--radius-sm, 4px);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.circular {
+  border-radius: 50%;
+}
+
+.rectangular {
+  border-radius: var(--radius-md, 8px);
+}

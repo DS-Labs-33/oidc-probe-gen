@@ -1,0 +1,310 @@
+.carouselViewport {
+  --visible-count: 1;
+  --track-gap: 12px;
+  --active-width: min(74vw, 300px);
+  --gutter: calc((100% - var(--active-width)) / 2);
+  --card-width: var(--active-width);
+  --reels-fade-rgb: 241, 223, 211;
+
+  position: relative;
+  margin-inline: calc(-1 * var(--space-16, 16px));
+  width: calc(100% + 2 * var(--space-16, 16px));
+}
+
+.carouselViewportCompact {
+  --gutter: 0px;
+  margin-inline: 0;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .carouselViewport {
+    --visible-count: 3;
+    --track-gap: 16px;
+    --gutter: 64px;
+    --active-width: calc(100% - (2 * var(--gutter)));
+    --card-width: calc(
+      (var(--active-width) - (var(--track-gap) * (var(--visible-count) - 1))) /
+        var(--visible-count)
+    );
+
+    margin-inline: 0;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .carouselViewport {
+    --visible-count: 4;
+    --track-gap: 16px;
+    --gutter: 72px;
+    --active-width: calc(100% - (2 * var(--gutter)));
+    --card-width: calc(
+      (var(--active-width) - (var(--track-gap) * (var(--visible-count) - 1))) /
+        var(--visible-count)
+    );
+  }
+}
+
+.track {
+  display: flex;
+  gap: var(--track-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline-start: var(--gutter);
+  scroll-behavior: auto;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 4px 0 8px var(--gutter);
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.trackNoOverflow {
+  padding-left: 0;
+  padding-right: 0;
+  justify-content: flex-start;
+  scroll-padding-inline-start: 0;
+}
+
+.trackEndSpacer {
+  flex: 0 0 max(0px, calc(var(--gutter) - var(--track-gap)));
+  height: 1px;
+  pointer-events: none;
+}
+
+.card,
+.card:hover,
+.card:active,
+.card:focus,
+.card:focus-visible,
+.card[data-active="true"]:active {
+  transform: none !important;
+  scale: 1 !important;
+  animation: none !important;
+}
+
+.card {
+  position: relative;
+  flex: 0 0 var(--card-width);
+  width: var(--card-width);
+  aspect-ratio: 9 / 16;
+  border-radius: var(--radius-card, 6px);
+  overflow: hidden;
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.22));
+  background-color: var(--color-neutral-900, #2E1626);
+  box-shadow: var(--shadow-level1);
+  scroll-snap-align: start;
+  cursor: pointer;
+  transition: opacity 0.2s ease,
+              border-color 0.15s ease !important;
+}
+
+.card:hover {
+  border-color: var(--color-primary, #2E1626);
+}
+
+.soundToggle,
+.soundToggle:hover,
+.soundToggle:active,
+.soundToggle:focus,
+.soundToggle:focus-visible {
+  transform: none !important;
+  scale: 1 !important;
+  animation: none !important;
+}
+
+.cardInactive {
+  opacity: 0.45;
+  pointer-events: none;
+  box-shadow: none;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(42, 20, 32, 0.14) 0%,
+    rgba(42, 20, 32, 0) 20%,
+    rgba(42, 20, 32, 0) 78%,
+    rgba(42, 20, 32, 0.22) 100%
+  );
+  pointer-events: none;
+}
+
+.brandMark {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  height: 16px;
+  width: auto;
+  opacity: 0.9;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.4));
+  pointer-events: none;
+}
+
+.soundToggle {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.22));
+  background-color: rgba(241, 223, 211, 0.94);
+  color: var(--color-primary, #2E1626);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transform: none !important;
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease !important;
+}
+
+.soundToggle:active {
+  transform: none !important;
+}
+
+.soundToggle:hover {
+  background-color: #FAF5F0;
+  border-color: var(--color-primary, #2E1626);
+}
+
+.fadeZone {
+  position: absolute;
+  top: 0;
+  bottom: 8px;
+  width: var(--gutter);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.fadeZoneLeft {
+  left: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(var(--reels-fade-rgb), 1) 0%,
+    rgba(var(--reels-fade-rgb), 0.86) 36%,
+    rgba(var(--reels-fade-rgb), 0.36) 76%,
+    rgba(var(--reels-fade-rgb), 0) 100%
+  );
+}
+
+.fadeZoneRight {
+  right: 0;
+  background: linear-gradient(
+    270deg,
+    rgba(var(--reels-fade-rgb), 1) 0%,
+    rgba(var(--reels-fade-rgb), 0.86) 36%,
+    rgba(var(--reels-fade-rgb), 0.36) 76%,
+    rgba(var(--reels-fade-rgb), 0) 100%
+  );
+}
+
+.arrowSlot {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .arrowSlot {
+    position: absolute;
+    top: 4px;
+    bottom: 8px;
+    width: var(--gutter);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 4;
+  }
+
+  .arrowSlotLeft {
+    left: 0;
+  }
+
+  .arrowSlotRight {
+    right: 0;
+  }
+
+  .sideArrow {
+    pointer-events: auto;
+    width: 48px;
+    height: 72px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: var(--color-primary, #2E1626);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: none !important;
+    transition: color 0.15s ease, opacity 0.15s ease !important;
+  }
+
+  .sideArrow:hover {
+    color: var(--color-accent, #7A4A3A);
+    background: transparent;
+  }
+
+  .sideArrow:focus-visible {
+    outline: 3px solid var(--color-focus-ring, #1F5F63);
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+}
+
+.soundToggle:focus-visible,
+.card:focus-visible {
+  outline: 3px solid var(--color-focus-ring, #1F5F63);
+  outline-offset: 2px;
+}
+
+.footerRow {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.followLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-primary, #2E1626);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: rgba(46, 22, 38, 0.45);
+  transform: none !important;
+  transition: color 0.15s ease,
+              text-decoration-color 0.15s ease !important;
+}
+
+.followLink:hover {
+  color: var(--color-accent, #7A4A3A);
+  text-decoration-color: var(--color-accent, #7A4A3A);
+}
+
+.followLink:active {
+  transform: none !important;
+}
+
+.followLink:focus-visible {
+  outline: 3px solid var(--color-focus-ring, #1F5F63);
+  outline-offset: 3px;
+}

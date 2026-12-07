@@ -1,0 +1,66 @@
+.toast {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-16);
+  background-color: var(--color-primary, #1C1917);
+  color: var(--color-text-inverse, #FFFFFF);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md, 8px);
+  box-shadow: var(--shadow-modal);
+  font-family: var(--font-family);
+  min-width: 300px;
+  max-width: 440px;
+  animation: slideIn var(--motion-page);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.title {
+  font-size: var(--text-body-small-size);
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.description {
+  font-size: var(--text-caption-size);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.4;
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.closeButton:hover {
+  color: #FFFFFF;
+  opacity: 1;
+}
+
+.closeButton:active {
+  transform: scale(0.97);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,129 @@
+.button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  border: 1px solid transparent;
+  border-radius: var(--radius-component, 8px);
+  font-family: var(--font-family);
+  font-size: var(--text-button-size);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: var(--text-button-lh);
+  cursor: pointer;
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease,
+              color 0.15s ease,
+              opacity 0.15s ease;
+  outline: none;
+  user-select: none;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--color-focus-ring, #1F5F63);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Warm Champagne Sand & Espresso Plum Variants */
+.primary {
+  background-color: var(--color-primary, #2E1626);
+  color: var(--color-text-inverse, #F1DFD3);
+  border: 1px solid var(--color-primary, #2E1626);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover, #432138);
+  border-color: var(--color-primary-hover, #432138);
+}
+
+.secondary {
+  background-color: var(--color-secondary, #E4C5B3);
+  color: var(--color-text-primary, #2E1626);
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.22));
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-hover, #D9B49F);
+  border-color: var(--color-accent-border, rgba(46, 22, 38, 0.35));
+}
+
+.outline {
+  background-color: transparent;
+  border: 1px solid var(--color-border, rgba(46, 22, 38, 0.35));
+  color: var(--color-text-primary, #2E1626);
+}
+
+.outline:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle, #E9D2C2);
+  border-color: var(--color-primary, #2E1626);
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--color-text-primary, #2E1626);
+  border-color: transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle, #E9D2C2);
+  color: var(--color-primary, #2E1626);
+}
+
+.danger {
+  background-color: var(--color-danger, #9B2537);
+  color: #FAF5F0;
+  border-color: var(--color-danger, #9B2537);
+}
+
+.danger:hover:not(:disabled) {
+  background-color: #7E1D2C;
+  border-color: #7E1D2C;
+}
+
+/* Sizes */
+.sm {
+  padding: var(--space-4) var(--space-12);
+  height: 32px;
+  font-size: 0.8125rem;
+}
+
+.md {
+  padding: var(--space-8) var(--space-16);
+  height: 40px;
+}
+
+.lg {
+  padding: var(--space-12) var(--space-24);
+  height: 48px;
+  font-size: var(--text-body-size);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

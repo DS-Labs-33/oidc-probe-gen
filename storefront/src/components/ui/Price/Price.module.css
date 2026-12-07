@@ -1,0 +1,29 @@
+.priceWrapper {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-8);
+  font-family: var(--font-family);
+}
+
+.amount {
+  font-weight: var(--text-price-weight);
+  color: var(--color-text-primary);
+}
+
+.discounted {
+  color: var(--color-danger);
+}
+
+.originalAmount {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.sm .amount { font-size: var(--text-body-size); }
+.sm .originalAmount { font-size: var(--text-body-small-size); }
+
+.md .amount { font-size: var(--text-price-size); }
+.md .originalAmount { font-size: var(--text-body-size); }
+
+.lg .amount { font-size: var(--text-h3-size); }
+.lg .originalAmount { font-size: var(--text-h4-size); }

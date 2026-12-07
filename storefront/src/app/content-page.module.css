@@ -1,0 +1,49 @@
+.page {
+  padding: var(--space-32) 0 var(--space-80);
+  font-family: var(--font-family);
+}
+
+.narrow {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+  .narrow {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+.body {
+  margin-top: var(--space-32);
+  color: var(--color-text-secondary);
+  font-size: var(--text-body-size);
+  line-height: 1.75;
+}
+
+.paragraph {
+  margin: 0 0 var(--space-20) 0;
+}
+
+.sectionTitle {
+  margin: var(--space-32) 0 var(--space-12) 0;
+  color: var(--color-text-primary);
+  font-family: var(--font-family-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.faqGroup {
+  margin-top: var(--space-48);
+}
+
+.faqTitle {
+  margin: 0 0 var(--space-16) 0;
+  font-family: var(--font-family-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+}

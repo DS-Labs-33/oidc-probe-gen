@@ -1,0 +1,55 @@
+export const apiEndpoints = {
+  products: '/products',
+  categories: '/categories',
+  categoryNavigation: '/categories/navigation',
+  homeBanners: '/home-banners',
+  wishlist: {
+    get: '/wishlist',
+    toggle: '/wishlist/toggle',
+    items: '/wishlist/items',
+    item: (productId: string) => `/wishlist/items/${productId}`,
+    merge: '/wishlist/merge',
+    guest: '/wishlist/guest',
+  },
+  orders: {
+    list: '/orders',
+    get: (id: string) => `/orders/${id}`,
+    requestReturn: (id: string) => `/orders/${id}/return`,
+    updateAddress: (id: string) => `/orders/${id}/address`,
+  },
+  cart: {
+    sync: '/cart/sync',
+  },
+  checkout: {
+    createSession: '/checkout/create-session',
+    verifyPayment: '/checkout/verify-payment',
+    cancelSession: '/checkout/cancel-session',
+    config: '/checkout/config',
+    validateCoupon: '/checkout/coupons/validate',
+    receipt: (orderId: string) => `/checkout/orders/${orderId}/receipt`,
+  },
+  shipping: {
+    trackOrder: (orderId: string) => `/shipping/orders/${orderId}/track`,
+  },
+  users: '/users',
+  configuration: '/configuration',
+  search: '/search',
+  reviews: '/reviews',
+  auth: {
+    sendOtp: '/auth/otp/send',
+    resendOtp: '/auth/otp/resend',
+    verifyOtp: '/auth/otp/verify',
+    refresh: '/auth/refresh',
+    me: '/auth/me',
+    profile: '/auth/profile',
+    logout: '/auth/logout',
+  },
+  addresses: {
+    list: '/addresses',
+    create: '/addresses',
+    update: (id: string) => `/addresses/${id}`,
+    delete: (id: string) => `/addresses/${id}`,
+    setDefault: (id: string) => `/addresses/${id}/default`,
+  },
+} as const;
+

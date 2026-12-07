@@ -1,0 +1,67 @@
+name: dclub-backend
+
+services:
+  backend:
+    container_name: backend
+    env_file:
+      - ./backend/.env
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    expose:
+      - "3002"
+    volumes:
+      - type: bind
+        source: ./media
+        target: /data/media
+    networks:
+      - ingress
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3002/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    logging: &backend-logging
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+  media:
+    container_name: media
+    image: nginx:1.28.3-alpine
+    expose:
+      - "80"
+    volumes:
+      - type: bind
+        source: ./media
+        target: /srv/media
+        read_only: true
+      - type: bind
+        source: ./media/nginx.conf
+        target: /etc/nginx/conf.d/default.conf
+        read_only: true
+    networks:
+      - ingress
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/healthz || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    logging: *backend-logging
+
+networks:
+  ingress:
+    name: dclub_ingress

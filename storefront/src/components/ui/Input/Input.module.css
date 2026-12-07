@@ -1,0 +1,106 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  font-family: var(--font-family);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.label {
+  font-size: var(--text-label-size);
+  font-weight: var(--text-label-weight);
+  line-height: var(--text-label-lh);
+  letter-spacing: var(--text-label-ls);
+  color: var(--color-text-primary);
+}
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  padding: var(--space-8) var(--space-12);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-component, 10px);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-size: var(--text-body-size);
+  transition: border-color var(--motion-hover), box-shadow var(--motion-hover);
+  outline: none;
+}
+
+.input:hover:not(:disabled):not(:focus):not(.hasError) {
+  border-color: var(--color-neutral-400, #B8B0A4);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.input:focus {
+  border-color: var(--color-accent, #CE6F88);
+  box-shadow: 0 0 0 1px var(--color-accent, #CE6F88), 0 0 0 3px var(--color-focus-ring);
+}
+
+.input:disabled {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-disabled);
+  cursor: not-allowed;
+  border-color: var(--color-border-subtle);
+}
+
+.hasError {
+  border-color: var(--color-danger);
+}
+
+.hasError:focus {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 1px var(--color-danger), 0 0 0 3px var(--color-danger-subtle);
+}
+
+.hasLeftIcon {
+  padding-left: var(--space-40);
+}
+
+.hasRightIcon {
+  padding-right: var(--space-40);
+}
+
+.leftIcon,
+.rightIcon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.leftIcon {
+  left: var(--space-12);
+}
+
+.rightIcon {
+  right: var(--space-12);
+}
+
+.errorText {
+  margin: 0;
+  font-size: var(--text-caption-size);
+  color: var(--color-danger);
+}
+
+.helperText {
+  margin: 0;
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}

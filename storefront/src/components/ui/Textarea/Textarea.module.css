@@ -1,0 +1,74 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  font-family: var(--font-family);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.label {
+  font-size: var(--text-label-size);
+  font-weight: var(--text-label-weight);
+  line-height: var(--text-label-lh);
+  letter-spacing: var(--text-label-ls);
+  color: var(--color-text-primary);
+}
+
+.textarea {
+  width: 100%;
+  padding: var(--space-12);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-component, 10px);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-size: var(--text-body-size);
+  font-family: var(--font-family);
+  transition: border-color var(--motion-hover), box-shadow var(--motion-hover);
+  outline: none;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.textarea:hover:not(:disabled):not(:focus):not(.hasError) {
+  border-color: var(--color-neutral-400, #B8B0A4);
+}
+
+.textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.textarea:focus {
+  border-color: var(--color-accent, #CE6F88);
+  box-shadow: 0 0 0 1px var(--color-accent, #CE6F88), 0 0 0 3px var(--color-focus-ring);
+}
+
+.textarea:disabled {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-disabled);
+  cursor: not-allowed;
+  border-color: var(--color-border-subtle);
+}
+
+.hasError {
+  border-color: var(--color-danger);
+}
+
+.hasError:focus {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 1px var(--color-danger), 0 0 0 3px var(--color-danger-subtle);
+}
+
+.errorText {
+  margin: 0;
+  font-size: var(--text-caption-size);
+  color: var(--color-danger);
+}
+
+.helperText {
+  margin: 0;
+  font-size: var(--text-caption-size);
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,77 @@
+name: dclub-frontends
+
+services:
+  storefront:
+    container_name: storefront
+    env_file:
+      - ./storefront/.env
+    build:
+      context: ./storefront
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: "/api/v1"
+        API_URL: "http://backend:3002"
+    environment:
+      HOSTNAME: "0.0.0.0"
+      API_URL: "http://backend:3002"
+      INTERNAL_API_URL: "http://backend:3002/api/v1"
+      NEXT_PUBLIC_API_URL: "/api/v1"
+    expose:
+      - "3000"
+    networks:
+      - ingress
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "const net=require('net');const c=net.connect(3000,'127.0.0.1');c.on('connect',()=>{c.destroy();process.exit(0)});c.on('error',()=>process.exit(1))"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    logging: &frontend-logging
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+  admin-panel:
+    container_name: admin-panel
+    env_file:
+      - ./admin/.env
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: "https://api.thedclub.com/api/v1"
+    environment:
+      HOSTNAME: "0.0.0.0"
+      API_URL: "http://backend:3002"
+      INTERNAL_API_URL: "http://backend:3002/api/v1"
+      NEXT_PUBLIC_API_URL: "https://api.thedclub.com/api/v1"
+    expose:
+      - "3001"
+    networks:
+      - ingress
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "const net=require('net');const c=net.connect(3001,'127.0.0.1');c.on('connect',()=>{c.destroy();process.exit(0)});c.on('error',()=>process.exit(1))"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    logging: *frontend-logging
+
+networks:
+  ingress:
+    name: dclub_ingress
